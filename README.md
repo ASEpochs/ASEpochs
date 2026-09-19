@@ -1,5 +1,11 @@
 <div align="center">
 
+<p align="center">
+  <a href="https://github.com/ASEpochs/ASEpochs/blob/main/README.md">English</a>
+  ·
+  <a href="https://github.com/ASEpochs/ASEpochs/blob/main/README_ZH.md">简体中文</a>
+</p>
+
 # Zhiquan Huang · ASEpochs
 
 ### Time Series Research · Deep Learning · AI Agent Engineering
