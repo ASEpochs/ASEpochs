@@ -6,7 +6,7 @@
   <a href="https://github.com/ASEpochs/ASEpochs/blob/main/README_ZH.md">简体中文</a>
 </p>
 
-# 黄志权 · ASEpochs
+# 黄志泉 · ASEpochs
 
 ### 时间序列研究 · 深度学习 · AI Agent 工程
 
