@@ -1,9 +1,7 @@
 <div align="center">
 
 <p align="center">
-  <a href="https://github.com/ASEpochs/ASEpochs/blob/main/README.md">English</a>
-  ·
-  <a href="https://github.com/ASEpochs/ASEpochs/blob/main/README_ZH.md">简体中文</a>
+  <a href="https://github.com/ASEpochs/ASEpochs/blob/main/README.md">English</a> · <a href="https://github.com/ASEpochs/ASEpochs/blob/main/README_ZH.md">简体中文</a>
 </p>
 
 # 黄志泉 · ASEpochs
@@ -18,7 +16,7 @@
 
 我目前是**计算机科学与技术专业硕士研究生**。我的研究起步于时间序列预测、表征学习与深度学习，目前正拓展至 **AI Agent、Agent Memory、自进化智能体与递归自我改进（RSI）**。我也在构建和评测 Agent 系统，研究推理、工具调用、记忆与透明执行如何支持更可靠的智能体行为。
 
-论文、教育经历、荣誉与更完整的学术背景，请访问我的**[个人主页](https://asepochs.github.io/)**。
+论文、教育经历、荣誉与更完整的学术背景，请访问我的 **[个人主页](https://asepochs.github.io/)**。
 
 ## 研究方向
 
@@ -39,7 +37,7 @@
 
 ## 研究脉络
 
-我的研究从时间序列数据智能拓展至智能体记忆与自进化系统，关注 Agent 推理、工具使用和评测的可观测性。论文、教育经历与近期动态详见**[个人主页](https://asepochs.github.io/)**。
+我的研究从时间序列数据智能拓展至智能体记忆与自进化系统，关注 Agent 推理、工具使用和评测的可观测性。论文、教育经历与近期动态详见 **[个人主页](https://asepochs.github.io/)**。
 
 ## 相关链接
 
