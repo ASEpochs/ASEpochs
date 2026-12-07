@@ -31,9 +31,9 @@ For publications, education, honors, and a fuller academic profile, visit my **[
 
 | Project | Description | Links |
 | --- | --- | --- |
-| **EpochFlow · 纪流** | An observable and evaluable multi-agent platform with structured routing, dynamic Skills, tools/RAG, a 50-model experiment center, and LLM-as-Judge. Built with FastAPI and Vue. | [Repository](https://github.com/ASEpochs/epochflow) · [Live system](https://epochflow-web.onrender.com/) |
-| **AI Digital Teacher Agent** | A multimodal classroom observation Agent for camera perception, behavior reasoning, session memory, voice intervention, and structured class reports. | [Repository](https://github.com/ASEpochs/ai-digital-teacher) · [Live system](https://asepochs.github.io/ai-digital-teacher/) |
-| **Pi-NL2SQL-Agent** | A Pi Coding Agent research prototype for natural-language-to-SQL studies, with isolated sessions, Skills and tools, read-only SQLite execution, BIRD EX evaluation, and observable runs. | [Repository](https://github.com/ASEpochs/pi-nl2sql-agent) |
+| **EpochFlow&nbsp;·&nbsp;纪流** | An observable and evaluable multi-agent engineering platform featuring structured routing, dynamic Skills, tools/RAG, a 50-model experimentation center, and LLM-as-Judge. Built with FastAPI and Vue. | [Repository](https://github.com/ASEpochs/epochflow)&nbsp;·&nbsp;[Live Demo](https://epochflow-web.onrender.com/) |
+| **AI&nbsp;Digital&nbsp;Teacher&nbsp;Agent** | A multimodal classroom observation agent featuring camera perception, behavior reasoning, session memory, voice interventions, and structured classroom reports. | [Repository](https://github.com/ASEpochs/ai-digital-teacher)&nbsp;·&nbsp;[Live Demo](https://asepochs.github.io/ai-digital-teacher/) |
+| **Pi&#8209;NL2SQL&#8209;Agent** | A natural-language-to-SQL research prototype built with Pi Coding Agent, featuring isolated sessions, Skills and tools, read-only SQLite execution, BIRD EX evaluation, and observable execution traces. | [Repository](https://github.com/ASEpochs/pi-nl2sql-agent) |
 
 ## Research Profile
 
