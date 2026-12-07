@@ -32,10 +32,8 @@ For publications, education, honors, and a fuller academic profile, visit my **[
 | Project | Description | Links |
 | --- | --- | --- |
 | **EpochFlow · 纪流** | An observable and evaluable multi-agent platform with structured routing, dynamic Skills, tools/RAG, a 50-model experiment center, and LLM-as-Judge. Built with FastAPI and Vue. | [Repository](https://github.com/ASEpochs/epochflow) · [Live system](https://epochflow-web.onrender.com/) |
-| **Pi-NL2SQL-Agent** | A Pi Coding Agent research prototype for natural-language-to-SQL studies, with isolated sessions, Skills and tools, read-only SQLite execution, BIRD EX evaluation, and observable runs. | [Repository](https://github.com/ASEpochs/pi-nl2sql-agent) |
 | **AI Digital Teacher Agent** | A multimodal classroom observation Agent for camera perception, behavior reasoning, session memory, voice intervention, and structured class reports. | [Repository](https://github.com/ASEpochs/ai-digital-teacher) · [Live system](https://asepochs.github.io/ai-digital-teacher/) |
-| **CREST** | Contextual residual estimation and slope-aware trends for irregular multivariate time-series forecasting. | [Repository](https://github.com/ASEpochs/CREST) |
-| **SCPaT** | Semantic structured partitioning for patch-based multivariate time-series forecasting. | [Repository](https://github.com/ASEpochs/SCPaT) |
+| **Pi-NL2SQL-Agent** | A Pi Coding Agent research prototype for natural-language-to-SQL studies, with isolated sessions, Skills and tools, read-only SQLite execution, BIRD EX evaluation, and observable runs. | [Repository](https://github.com/ASEpochs/pi-nl2sql-agent) |
 
 ## Research Profile
 
