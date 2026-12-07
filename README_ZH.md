@@ -29,9 +29,9 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
-| **EpochFlow · 纪流** | 可观测、可评测的多 Agent 工程平台，包含结构化路由、动态 Skills、工具/RAG、50 模型实验中心与 LLM-as-Judge，使用 FastAPI 和 Vue 构建。 | [项目仓库](https://github.com/ASEpochs/epochflow) · [在线体验](https://epochflow-web.onrender.com/) |
-| **AI&nbsp;Digital&nbsp;Teacher&nbsp;Agent** | 多模态课堂观察 Agent，覆盖摄像头感知、行为推理、会话记忆、语音提醒与结构化课堂报告。 | [项目仓库](https://github.com/ASEpochs/ai-digital-teacher) · [在线体验](https://asepochs.github.io/ai-digital-teacher/) |
-| **Pi-NL2SQL-Agent** | 基于 Pi Coding Agent 的自然语言转 SQL 研究原型，提供独立会话、Skills 与工具、只读 SQLite 执行、BIRD EX 评测和运行轨迹观测。 | [项目仓库](https://github.com/ASEpochs/pi-nl2sql-agent) |
+| **EpochFlow&nbsp;·&nbsp;纪流** | 可观测、可评测的多 Agent 工程平台，包含结构化路由、动态 Skills、工具/RAG、50 模型实验中心与 LLM-as-Judge，使用 FastAPI 和 Vue 构建。 | [项目仓库](https://github.com/ASEpochs/epochflow)&nbsp;·&nbsp;[在线体验](https://epochflow-web.onrender.com/) |
+| **AI&nbsp;Digital&nbsp;Teacher&nbsp;Agent** | 多模态课堂观察 Agent，覆盖摄像头感知、行为推理、会话记忆、语音提醒与结构化课堂报告。 | [项目仓库](https://github.com/ASEpochs/ai-digital-teacher)&nbsp;·&nbsp;[在线体验](https://asepochs.github.io/ai-digital-teacher/) |
+| **Pi&#8209;NL2SQL&#8209;Agent** | 基于 Pi Coding Agent 的自然语言转 SQL 研究原型，提供独立会话、Skills 与工具、只读 SQLite 执行、BIRD EX 评测和运行轨迹观测。 | [项目仓库](https://github.com/ASEpochs/pi-nl2sql-agent) |
 
 ## 研究脉络
 
